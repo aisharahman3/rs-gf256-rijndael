@@ -1,0 +1,7 @@
+[package]
+authors = ["Diego Salas"]
+name = "gf256-rijndael"
+version = "0.4.2"
+edition = "2021"
+description = "Arithmetic over GF(2^8) using the AES/Rijndael reduction polynomial (0x11B)."
+license = "BSD-3-Clause"
